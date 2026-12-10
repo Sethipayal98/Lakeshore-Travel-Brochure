@@ -1,0 +1,229 @@
+
+/* CSS VARIABLES */
+:root {
+    --primary-color: #123b50;
+    --secondary-color: #eaf1f3;
+    --text-color: #263238;
+    --accent-color: #f5b942;
+    --spacing: 20px;
+}
+
+/* GENERAL STYLING */
+body {
+    font-family: Arial, sans-serif;
+    color: var(--text-color);
+    margin: 0;
+}
+
+/* HEADER */
+header {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: var(--spacing);
+}
+
+/* NAVIGATION */
+.navbar {
+    background-color: var(--primary-color);
+}
+
+/* FOOTER */
+footer {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: var(--spacing);
+}
+
+/* HERO SECTION */
+
+.hero-section {
+    background-color: var(--secondary-color);
+    padding: 60px 0;
+}
+
+.hero-section h1 {
+    color: var(--primary-color);
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero-section p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.hero-section img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+/* ATTRACTIONS SECTION */
+
+.section-title {
+    color: var(--primary-color);
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.attraction-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing);
+}
+
+.attraction-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+    padding-bottom: 15px;
+    transition: transform 0.3s;
+}
+
+.attraction-card:hover {
+    transform: translateY(-5px);
+}
+
+.attraction-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.attraction-card h3 {
+    color: var(--primary-color);
+    font-size: 20px;
+    padding: 15px 15px 0;
+}
+
+.attraction-card p {
+    padding: 0 15px;
+}
+
+/* TABLET */
+@media screen and (max-width: 1023px) {
+    .attraction-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE */
+@media screen and (max-width: 767px) {
+    .attraction-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* IMPROVED RESPONSIVE DESIGN */
+
+/* Make images responsive */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Make attraction cards equal height */
+.attraction-card {
+    height: 100%;
+}
+
+/* Improve page background */
+#attractions {
+    background-color: var(--secondary-color);
+}
+
+/* Improve button appearance */
+.btn-warning {
+    background-color: var(--accent-color);
+    border: none;
+    font-weight: bold;
+    padding: 12px 25px;
+}
+
+.btn-warning:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* Improve navigation links */
+.navbar .nav-link {
+    transition: color 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: var(--accent-color);
+}
+
+
+/* TRAVEL PACKAGES SECTION */
+
+#packages {
+    background-color: var(--secondary-color);
+    border-radius: 12px;
+}
+
+#packages h2 {
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+#packages table {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#packages th {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 15px;
+}
+
+#packages td {
+    padding: 15px;
+    color: var(--text-color);
+}
+
+#packages tbody tr:hover {
+    background-color: #fff3d6;
+}
+
+
+/* CONTACT FORM */
+
+#contact {
+    background-color: var(--secondary-color);
+}
+
+#contact h2 {
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.contact-form {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+.contact-form label {
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.contact-form .form-control,
+.contact-form .form-select {
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.contact-form button {
+    width: 100%;
+}

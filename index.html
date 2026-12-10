@@ -1,0 +1,303 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Lakeshore Escape Travel Brochure</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Lakeshore Escape</h1>
+        <p>Discover. Explore. Experience.</p>
+    </header>
+
+    
+<!-- NAVIGATION -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="#">
+            Lakeshore Escape
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#myNavbar">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="myNavbar">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#attractions">Attractions</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#packages">Packages</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+
+            </ul>
+        </div>
+
+    </div>
+</nav>
+
+
+    
+<!-- MAIN CONTENT -->
+<main>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="hero-section">
+
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- TEXT COLUMN -->
+                <div class="col-lg-6">
+
+                    <h1>Discover Lakeshore City</h1>
+
+                    <p>
+                        Experience beautiful architecture,
+                        waterfront views, exciting attractions,
+                        and unforgettable adventures.
+                    </p>
+
+                    <a href="#attractions"
+                       class="btn btn-warning">
+                        Explore the City
+                    </a>
+
+                </div>
+
+                <!-- IMAGE COLUMN -->
+                <div class="col-lg-6">
+
+                    <img src="image/hero.jpg"
+                         class="img-fluid rounded"
+                
+                         alt="Beautiful waterfront city"
+            
+                 >
+
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    
+    <!-- ATTRACTIONS SECTION -->
+    <section id="attractions" class="container py-5">
+
+        <h2 class="text-center mb-4">
+            Six Experiences You Cannot Miss
+        </h2>
+
+        <div class="attraction-grid">
+
+            <article class="attraction-card">
+                <img src="image/river.jpg" alt="Chicago river cruise">
+                <h3>01. Architecture River Cruise</h3>
+                <p>Discover the city's amazing architecture while cruising along the river.</p>
+            </article>
+
+            <article class="attraction-card">
+                <img src="image/park.jpg" alt="Millennium Park">
+                <h3>02. Millennium Park</h3>
+                <p>Visit beautiful green spaces and the famous Cloud Gate sculpture.</p>
+            </article>
+
+            <article class="attraction-card">
+                <img src="image/skyline.jpg" alt="Chicago skyline">
+                <h3>03. Skydeck Chicago</h3>
+                <p>Enjoy breathtaking views of the city from above.</p>
+            </article>
+
+            <article class="attraction-card">
+                <img src="image/pier.jpg" alt="Navy Pier">
+                <h3>04. Navy Pier</h3>
+                <p>Experience entertainment, restaurants, and waterfront attractions.</p>
+            </article>
+
+            <article class="attraction-card">
+                <img src="image/museum.jpg" alt="Art museum">
+                <h3>05. Art Museum</h3>
+                <p>Explore incredible artwork, history, and culture.</p>
+            </article>
+
+            <article class="attraction-card">
+                <img src="image/garden.jpg" alt="Botanical garden">
+                <h3>06. Botanical Garden</h3>
+                <p>Relax and enjoy beautiful gardens and nature.</p>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- TRAVEL PACKAGES SECTION -->
+    <section id="packages" class="container py-5">
+
+        <h2 class="text-center mb-4">
+            Explore Our Chicago Travel Packages
+        </h2>
+
+        <p class="text-center mb-4">
+            Choose the perfect package for your Chicago adventure.
+        </p>
+
+        <div class="table-responsive">
+            <table class="table table-bordered table-striped table-hover text-center">
+
+                <thead class="table-dark">
+                    <tr>
+                        <th>Package Name</th>
+                        <th>Duration</th>
+                        <th>Price</th>
+                        <th>Includes</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Chicago Explorer</td>
+                        <td>2 Days</td>
+                        <td>$199</td>
+                        <td>City tour and Millennium Park</td>
+                    </tr>
+
+                    <tr>
+                        <td>City Adventure</td>
+                        <td>3 Days</td>
+                        <td>$349</td>
+                        <td>River cruise and Skydeck</td>
+                    </tr>
+
+                    <tr>
+                        <td>Ultimate Chicago</td>
+                        <td>5 Days</td>
+                        <td>$599</td>
+                        <td>All six attractions and hotel stay</td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="container py-5">
+
+        <h2 class="text-center mb-3">
+            Plan Your Chicago Adventure
+        </h2>
+
+        <p class="text-center mb-4">
+            Contact us to learn more about our travel packages!
+        </p>
+
+        <div class="contact-form">
+
+            <form>
+
+                <div class="mb-3">
+                    <label for="name" class="form-label">
+                        Your Name
+                    </label>
+                    <input type="text"
+                           id="name"
+                           class="form-control"
+                           placeholder="Enter your name"
+                           required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="email" class="form-label">
+                        Email Address
+                    </label>
+                    <input type="email"
+                           id="email"
+                           class="form-control"
+                           placeholder="Enter your email"
+                           required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="package" class="form-label">
+                        Select Travel Package
+                    </label>
+
+                    <select id="package" class="form-select" required>
+                        <option value="">Choose a package</option>
+                        <option>Chicago Explorer</option>
+                        <option>City Adventure</option>
+                        <option>Ultimate Chicago</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label for="comments" class="form-label">
+                        Additional Comments
+                    </label>
+
+                    <textarea id="comments"
+                              class="form-control"
+                              rows="4"
+                              placeholder="Tell us about your travel plans">
+                    </textarea>
+                </div>
+
+                <button type="submit" class="btn btn-warning">
+                    Submit Inquiry
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+
+
+</main>
+ <!-- FOOTER -->
+    <footer>
+        <p>Copyright 2026 Lakeshore Escape</p>
+    </footer>
+
+</body>
+</html>
